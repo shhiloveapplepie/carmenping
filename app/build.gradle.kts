@@ -30,6 +30,8 @@ android {
             applicationIdSuffix = ".debug"
         }
         release {
+            // CI-only test signing; replace with a private release key before publishing.
+            signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
