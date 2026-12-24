@@ -1,0 +1,11 @@
+[package]
+name = "carmenping-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "carmenping_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = "0.21"
