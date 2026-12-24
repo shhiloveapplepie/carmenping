@@ -153,7 +153,7 @@ private fun CarmenpingApp(coreStatus: String) {
                             DetailScreen(
                                 title = previewTitles.firstOrNull { it.name == selectedTitle },
                                 onBack = { selectedTitle = null },
-                                isSaved = selectedTitle in savedTitles,
+                                isSaved = selectedTitle?.let { it in savedTitles } == true,
                                 onSave = {
                                     val name = selectedTitle ?: return@DetailScreen
                                     if (name in savedTitles) savedTitles.remove(name) else savedTitles.add(name)
